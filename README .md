@@ -8,7 +8,7 @@ Law student (Zetech University, LLB) and junior data analyst. I use **Python, SQ
 - **GitHub profile:** (https://github.com/baruch24)
 - **LinkedIn profile:** https://www.linkedin.com/in/enoch-baraka24
 - **LinkedIn capstone post:** (https://lnkd.in/p/dEMZbJqh)
-- **cv/Enoch_Baraka_CV.pdf:** 
+- **cv/Enoch_Baraka_CV.pdf** 
 
 ## Pinned repositories
 
